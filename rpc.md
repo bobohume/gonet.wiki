@@ -33,7 +33,7 @@
 # Rpc包头解析
 ## RpcHead
 
-message RpcHead{
+ message RpcHead{
 
     int64  Id = 1;//token(accountid或者playerid)
 
@@ -49,11 +49,11 @@ message RpcHead{
 
     string ActorName = 7;//actor名字
 
-}
+ }
 
 ### SERVICE
 //服务器类型
-enum SERVICE{
+ enum SERVICE{
 
     NONE= 0;
 
@@ -69,11 +69,11 @@ enum SERVICE{
 
     WORLDDBSERVER=6;//db
 
-};
+ };
 
 ### SEND
 //发送标志
-enum SEND{
+ enum SEND{
 
     POINT = 0;//指定集群id
 
@@ -81,11 +81,11 @@ enum SEND{
 
     BOARD_CAST = 2;//广播
 
-};
+ };
 
 # rpc包体解析
 //rpc 包
-message RpcPacket{
+ message RpcPacket{
 
     string FuncName = 1;//函数名
 
@@ -95,10 +95,10 @@ message RpcPacket{
 
     bytes RpcBody = 4;//参数序列化
 
-}
+ }
 
 # 集群信息
-message ClusterInfo{
+ message ClusterInfo{
 
     SERVICE Type = 1;//服务器类型
 
@@ -110,4 +110,4 @@ message ClusterInfo{
 
     uint32 SocketId = 5;//socket句柄id
 
-}
+ }
