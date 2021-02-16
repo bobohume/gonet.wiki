@@ -33,43 +33,43 @@
 # Rpc包头解析
 ## RpcHead
 
- message RpcHead{
+`message RpcHead{`
 
-    int64  Id = 1;//token(accountid或者playerid)
+    `int64  Id = 1;//token(accountid或者playerid)`
 
-    uint32  SocketId = 2;//目标socketid
+    `uint32  SocketId = 2;//目标socketid`
 
-    uint32  SrcClusterId = 3;//源集群id
+    `uint32  SrcClusterId = 3;//源集群id`
 
-    uint32  ClusterId = 4;//目标集群id
+    `uint32  ClusterId = 4;//目标集群id`
 
-    SERVICE  DestServerType = 5;//目标集群
+    `SERVICE  DestServerType = 5;//目标集群`
 
-    SEND SendType = 6;
+    `SEND SendType = 6;`
 
-    string ActorName = 7;//actor名字
+    `string ActorName = 7;//actor名字`
 
- }
+`}`
 
 ### SERVICE
 //服务器类型
- enum SERVICE{
+`enum SERVICE{`
 
-    NONE= 0;
+    `NONE= 0;`
 
-    CLIENT= 1;
+    `CLIENT= 1;`
 
-    GATESERVER= 2;//网关,转发服务
+    `GATESERVER= 2;//网关,转发服务`
 
-    ACCOUNTSERVER=3;//账号
+    `ACCOUNTSERVER=3;//账号`
 
-    WORLDSERVER=4;//世界
+    `WORLDSERVER=4;//世界`
 
-    ZONESERVER=5;//地图
+    `ZONESERVER=5;//地图`
 
-    WORLDDBSERVER=6;//db
+    `WORLDDBSERVER=6;//db`
 
- };
+`};`
 
 ### SEND
 //发送标志
@@ -85,7 +85,7 @@
 
 # rpc包体解析
 //rpc 包
- message RpcPacket{
+message RpcPacket{
 
     string FuncName = 1;//函数名
 
@@ -95,10 +95,10 @@
 
     bytes RpcBody = 4;//参数序列化
 
- }
+}
 
 # 集群信息
- message ClusterInfo{
+message ClusterInfo{
 
     SERVICE Type = 1;//服务器类型
 
@@ -110,4 +110,4 @@
 
     uint32 SocketId = 5;//socket句柄id
 
- }
+}
