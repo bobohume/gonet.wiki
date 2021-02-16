@@ -32,6 +32,7 @@
 
 # Rpc包头解析
 ## RpcHead
+
 message RpcHead{
 
     int64  Id = 1;//token(accountid或者playerid)
