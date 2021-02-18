@@ -1,8 +1,8 @@
 这里是一个文档的目录。欢迎大家修改本 Wiki。
 
 # **基础内容**
-* [actor驱动](https://github.com/bobohume/gonet/wiki/acotr)
-* rpc通信
+* [actor](https://github.com/bobohume/gonet/wiki/acotr)
+* [rpc](https://github.com/bobohume/gonet/wiki/rpc)
 * network
 * cluster集群以及服发现
 * db orm
