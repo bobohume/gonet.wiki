@@ -52,7 +52,7 @@
     }
 
 ### SERVICE
-//服务器类型
+    //服务器类型
     enum SERVICE{
 
     NONE= 0;
@@ -72,7 +72,7 @@
     };
 
 ### SEND
-//发送标志
+    //发送标志
     enum SEND{
 
     POINT = 0;//指定集群id
@@ -84,7 +84,7 @@
      };
 
 # rpc包体解析
-//rpc 包
+    //rpc 包
     message RpcPacket{
 
     string FuncName = 1;//函数名
