@@ -1,4 +1,5 @@
 # rpc
+  rpc包含服务器直接的协议加解密,具体看代码
   rpc模块附上性能测试
  请单元测试下 [rpc的性能代码](https://github.com/bobohume/gonet/blob/master/rpc/rpc_benchmark_test.go)
    
