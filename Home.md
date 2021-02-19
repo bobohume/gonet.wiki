@@ -9,7 +9,7 @@
 * [db](https://github.com/bobohume/gonet/wiki/db) 
 
 # **拓展模块**
-* raft同步
+* [raft](https://github.com/bobohume/gonet/wiki/raft)
 * pb模块
 * hashring一致性
 * navmesh寻路
