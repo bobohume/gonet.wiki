@@ -4,7 +4,7 @@
 * [actor](https://github.com/bobohume/gonet/wiki/acotr)
 * [rpc](https://github.com/bobohume/gonet/wiki/rpc)
 * [network](https://github.com/bobohume/gonet/wiki/network)
-* cluster集群以及服发现
+* [cluster](https://github.com/bobohume/gonet/wiki/common-cluster)
 * db orm
 
 # **拓展模块**
