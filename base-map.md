@@ -1,0 +1,1 @@
+红黑树map，go的map是桶结构，hash+拉链，是没有排序的map，拓展为有序map
