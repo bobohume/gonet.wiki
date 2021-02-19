@@ -12,7 +12,8 @@
 * [raft](https://github.com/bobohume/gonet/wiki/raft)
 * [pb](https://github.com/bobohume/gonet/wiki/pb)
 * [hashring](https://github.com/bobohume/gonet/wiki/base-hashring)
-* navmesh寻路
+* [红黑树map](https://github.com/bobohume/gonet/wiki/base-map)
+* [寻路](https://github.com/bobohume/gonet/wiki/%E5%AF%BB%E8%B7%AF%E6%A8%A1%E5%9D%97)
 * ai行为树状态机
 
 # **服务器架构**
