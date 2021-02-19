@@ -25,5 +25,7 @@ snowfalke为分布式机器码workid，支持etcd以及redis做 10bit位的机�
 
 ## cluster
 
+cluster集群client，clusterserver为cluster client管理者，方便分布式socket书写，socket全部用集群cluster替代
+
 
 
