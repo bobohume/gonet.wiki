@@ -5,6 +5,7 @@
 * [rpc](https://github.com/bobohume/gonet/wiki/rpc)
 * [network](https://github.com/bobohume/gonet/wiki/network)
 * [cluster](https://github.com/bobohume/gonet/wiki/common-cluster)
+* [common](https://github.com/bobohume/gonet/wiki/common)
 * db orm
 
 # **拓展模块**
