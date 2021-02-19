@@ -11,46 +11,47 @@ shardingfsm分片状态机，可以通过64uid+hashring分片确定分部在那�
 
         func (this *RaftManager) Add(Id int64){
 
-	if !this.IsLeader(){
+	     if !this.IsLeader(){
 
 		return
 
-	}
+	    }
 
-	_, clusterId := this.GetHashRing(Id)
+	    _, clusterId := this.GetHashRing(Id)
 
-	info := raft.ShardingInfo{Op:"add", Id:Id, ClusterId:clusterId}
+	   info := raft.ShardingInfo{Op:"add", Id:Id, ClusterId:clusterId}
 
-	this.Apply(info.ToByte(), 10*time.Microsecond)
+	   this.Apply(info.ToByte(), 10*time.Microsecond)
 
        }
 
+
        func (this *RaftManager) Del(Id int64){
 
-	if !this.IsLeader(){
+	     if !this.IsLeader(){
 
 		return
 
-	}
+	    }
 
-	info := raft.ShardingInfo{Op:"del", Id:Id, ClusterId:0}
+	    info := raft.ShardingInfo{Op:"del", Id:Id, ClusterId:0}
 
-	this.Apply(info.ToByte(), 10*time.Microsecond)
+	    this.Apply(info.ToByte(), 10*time.Microsecond)
 
       }
 
 
        func (this *RaftManager) IsSharding(Id int64) bool{
 
-	clusterId := this.m_Fsm.Get(Id)
+	   clusterId := this.m_Fsm.Get(Id)
 
-	if this.Id() == clusterId{
+	   if this.Id() == clusterId{
 
 		return true
 
-	}
+	  }
 
-	return false
+	  return false
 
        }
 
