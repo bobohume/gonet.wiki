@@ -6,7 +6,7 @@
 * [network](https://github.com/bobohume/gonet/wiki/network)
 * [cluster](https://github.com/bobohume/gonet/wiki/common-cluster)
 * [common](https://github.com/bobohume/gonet/wiki/common)
-* db orm
+* [db](https://github.com/bobohume/gonet/wiki/db) 
 
 # **拓展模块**
 * raft同步
