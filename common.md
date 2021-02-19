@@ -2,6 +2,8 @@
 
 ai行为树代码,可以配合ue蓝图生成go代码,目前excel也能配置出ai行为树
 
+编辑器也是生成代码，再在实现部分填写自己的代码，go的闭包，我感觉，手写代码问题不大
+
         this.Sequence.Init()
 
 	condition := betree.Condition{}
@@ -48,7 +50,6 @@ ai行为树代码,可以配合ue蓝图生成go代码,目前excel也能配置出a
 
 	}})
 
-编辑器也是生成代码，再onexec实现自己的代码，go的闭包，我感觉，手写闭包代码问题不大
 
 # other
 
