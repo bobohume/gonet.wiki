@@ -10,7 +10,7 @@
 
 # **拓展模块**
 * [raft](https://github.com/bobohume/gonet/wiki/raft)
-* pb模块
+* [pb](https://github.com/bobohume/gonet/wiki/pb)
 * hashring一致性
 * navmesh寻路
 * ai行为树状态机
