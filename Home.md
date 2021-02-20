@@ -16,7 +16,7 @@
 * [寻路](https://github.com/bobohume/gonet/wiki/%E5%AF%BB%E8%B7%AF%E6%A8%A1%E5%9D%97)
 * [ai行为树状态机](https://github.com/bobohume/gonet/wiki/common)
 * [tool](https://github.com/bobohume/gonet/wiki/tool)
-[安全](https://github.com/bobohume/gonet/wiki/%E5%AE%89%E5%85%A8)
+* [安全](https://github.com/bobohume/gonet/wiki/%E5%AE%89%E5%85%A8)
 
 # **服务器架构**
 * 架构
