@@ -28,7 +28,7 @@
 * 第三方中间件：etcd分布式服发现，redis分布式缓存。
 
 # **客户端**
-[客户端](https://github.com/bobohume/gonet-client)c++/lua/js/ts
+[客户端](https://github.com/bobohume/gonet-client)c++/lua/js/ts/go
 
 # 其他
 * [pb协议生成](https://github.com/bobohume/gonet/wiki/pb%E5%8D%8F%E8%AE%AE%E7%94%9F%E6%88%90)
