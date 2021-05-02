@@ -27,7 +27,7 @@
 * natgate网关服务，对外连接，消息防火墙，对内消息转发，集群服务
 * world世界服务，所有逻辑，集群服务
 * login 登陆服，网关负载以及a，b版本切换
-* 第三方中间件：etcd分布式服发现，redis分布式缓存。
+* 第三方中间件：etcd分布式服发现，redis分布式缓存，nats分布式消息队列。
 
 # **客户端**
 [客户端](https://github.com/bobohume/gonet-client)c++/lua/js/ts/go
