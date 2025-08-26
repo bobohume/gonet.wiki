@@ -11,7 +11,7 @@
 stub:
   gm_count: 1  //一台机器最多运行多少个stub(比如想一台机器运行一个stub就填1,比如10核,我开10个stub)
   stub_count:
-    # ActorName -> stub_count
+    //ActorName -> stub_count
     PlayerMgr: 10  //(10我想这个stub分布再十台机器,我又不需要关心发到那台机器上,用起来和面一样) 
     AccountMgr: 1
     ChatMgr: 1
