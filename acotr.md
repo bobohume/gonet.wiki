@@ -36,5 +36,12 @@ actor.RegisterCall(ctx context.Context, funcName string, call interface{})//acto
     SendMsg("COMMON_RegisterRequest",ServerType, Ip, Port)//发送给actor一个消息队列
     this.RegisterCall("COMMON_RegisterRequest", func(ctx context.Context, nType int, Ip string, Port int) {
 
+## actor定时器
+    RegisterTimer(3*time.Second, f.update) 这样就能注册一个3秒的定时器
+    RegisterTimer(3*time.Second, f.update, timer.WithCount(1))   这样就注册一个3秒后支持一次的定时器
+
+## actor mpsc
+    go自带的channel再信道满的时候会等待,实际游戏类型需要mailbox概念,只管投递，消费者慢慢跟上,这里用了mpsc.Queue无锁队列,后续有很多开源的项目都copy了这个替换了channel
+
 
 gonet所有模块都是一个actor,比如聊天,邮件,排行榜,甚至玩家也是细分到互不相干的actor
