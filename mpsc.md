@@ -14,6 +14,7 @@
 
 # mpsc 优势
 1. 无锁队列
+
 2.mailbox无锁等待
 
 # mpsc aba问题
