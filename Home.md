@@ -7,6 +7,8 @@
 * [cluster](https://github.com/bobohume/gonet/wiki/common-cluster)
 * [common](https://github.com/bobohume/gonet/wiki/common)
 * [db](https://github.com/bobohume/gonet/wiki/db) 
+* [stub集群](https://github.com/bobohume/gonet/wiki/stub)
+* [mpsc](https://github.com/bobohume/gonet/wiki/mpsc)
 
 # **拓展模块**
 * [raft](https://github.com/bobohume/gonet/wiki/raft)
