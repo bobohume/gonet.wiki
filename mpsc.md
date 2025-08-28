@@ -2,9 +2,9 @@
 * actor 模型已消息队列为主
 * golang 通用模型  GMP(groutinue+channel)
 * actor 模型已多生成者但消费者为主
-* 试想下一个场景,假如actor用channel,channel内部是有容量的,当容量满了以后,gmp模型会把当前actor所在的g 放到netpoller 线程上去,那这个
+* 试想下一个场景,假如actor用channel,channel内部是有容量的,当容量满了以后,gmp模型会把当前actor所在的g 
 
-actor的生产者会被卡住不在执行,一直到actor消费完数据,其他生产者actor才会被继续执行
+放到netpoller 线程上去,那投递给这个actor的生产者会被卡住不在执行,一直到actor消费完数据,其他生产者actor才会被继续执行
 
 * 实际生产环境有很多actor其他actor被其中一个actor拖垮,导致系统无法进行下去
 
